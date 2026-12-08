@@ -27,7 +27,7 @@ jobs:
     - name: download artifact
       uses: actions/download-artifact@v8
       with:
-        name: hello-artifact
+        name: artifacts
         path: hello.txt
     - name: Display content
       run: cat ./artifacts/hello.txt
